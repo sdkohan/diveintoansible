@@ -70,6 +70,7 @@ for i in 16; do clear;
   clear
 
   cd ..
+done
 
 for i in 17; do clear;
   cd $i
@@ -92,5 +93,4 @@ for i in 17; do clear;
   ansible-playbook variables_playbook.yaml -e @extra_vars_file.json
   read
   clear
-done
 done
