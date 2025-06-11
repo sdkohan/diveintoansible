@@ -30,7 +30,7 @@
         name: "{{ item }}"
         state: absent
       with_items:
-        - centos
+        - quay.io/centos/centos
         - ubuntu
         - redis
         - nginx
